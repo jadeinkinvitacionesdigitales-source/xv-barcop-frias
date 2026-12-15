@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryelis Masiel · Mis XV Años · 26 dic 2026</title>
+<meta name="description" content="Jennifer Barcop y Saúl Frías te invitan · 26 de diciembre 2026, 8:00 PM · La Tosca, Margarita Chepo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aryelis Masiel · Mis XV Años · 26 dic 2026">
+<meta property="og:description" content="Jennifer Barcop y Saúl Frías te invitan · 26 de diciembre 2026, 8:00 PM · La Tosca, Margarita Chepo">
+<meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-barcop-frias/">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-barcop-frias/img/vista-previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Mis XV Años de Aryelis Masiel Frías Cortés · 26 de diciembre de 2026">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jadeinkinvitacionesdigitales-source.github.io/xv-barcop-frias/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Italiana&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a1a44; --azul:#1d3f8f; --azul-claro:#7fa6ff;
+    --plata:#dfe6f3; --oro:#e7c77a; --oro-2:#fff1c2;
+    --f-script:'Parisienne', cursive; --f-texto:'Cormorant Garamond', Georgia, serif; --f-titulo:'Italiana', Georgia, serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#050b20}
+  body{background:transparent;color:var(--plata);font-family:var(--f-texto);overflow-x:hidden}
+  body{-webkit-font-smoothing:antialiased}
+  .seccion{position:relative;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 22px;overflow:hidden;isolation:isolate}
+  .fondo{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-2}
+  /* Un solo fondo fijo para toda la invitación: el contenido hace scroll encima */
+  body::before{content:"";position:fixed;inset:0;background:url(media/fondo-unico.webp) center/cover no-repeat;z-index:-2}
+  body::after{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at center,rgba(5,11,32,.1),rgba(5,11,32,.6));z-index:-1;pointer-events:none}
+  main .fondo,main .seccion::after{display:none}
+  .f-satin,.f-bokeh,.f-terciopelo,.f-lazos,.f-perlas,.f-galaxia{background-image:url(media/fondo-unico.webp)}
+
+  /* Portada */
+  #portada{height:100vh;height:100dvh;min-height:560px}
+  .marco{position:relative;padding:34px 26px;border:1px solid rgba(231,199,122,.7);border-radius:18px;background:rgba(5,11,32,.35);backdrop-filter:blur(2px);box-shadow:0 0 30px rgba(231,199,122,.25), inset 0 0 25px rgba(231,199,122,.12)}
+  .marco::before,.marco::after{content:"✦";position:absolute;color:var(--oro);font-size:18px;text-shadow:0 0 10px var(--oro)}
+  .marco::before{top:-12px;left:-6px}.marco::after{bottom:-12px;right:-6px}
+  .kicker{font-family:var(--f-titulo);letter-spacing:.35em;font-size:12px;color:var(--oro-2);text-transform:uppercase}
+  .titulo-script{font-family:var(--f-script);font-size:76px;line-height:1.05;margin:10px 0;
+    background:linear-gradient(100deg,#b8862b 0%,#fff1c2 25%,#e7c77a 45%,#fffbe6 60%,#b8862b 80%);background-size:250% 100%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;animation:brillo 4.5s linear infinite;filter:drop-shadow(0 0 10px rgba(231,199,122,.45))}
+  @keyframes brillo{to{background-position:-250% 0}}
+  .nombre{font-family:var(--f-texto);font-weight:600;font-size:30px;line-height:1.2;letter-spacing:.03em;color:#fff;text-shadow:0 0 14px rgba(127,166,255,.9),0 1px 6px rgba(0,0,0,.6)}
+  .titulo-serif{font-family:var(--f-texto);font-weight:600;font-size:76px;line-height:1.05;margin:10px 0;color:var(--oro-2);text-shadow:0 0 14px rgba(231,199,122,.5)}
+  .fecha-corta{margin-top:14px;font-family:var(--f-titulo);font-size:15px;letter-spacing:.25em;color:var(--oro)}
+  .btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:14px 30px;border-radius:999px;border:1px solid var(--oro);
+    background:linear-gradient(135deg,#1d3f8f,#0a1a44);color:var(--oro-2);font-family:var(--f-titulo);letter-spacing:.18em;font-size:13px;text-decoration:none;cursor:pointer;
+    box-shadow:0 0 0 0 rgba(231,199,122,.6);animation:latido 2.4s ease-in-out infinite;transition:transform .25s}
+  .btn:hover{transform:translateY(-2px) scale(1.03)}
+  @keyframes latido{0%,100%{box-shadow:0 0 0 0 rgba(231,199,122,.55)}50%{box-shadow:0 0 0 12px rgba(231,199,122,0)}}
+  .btn.verde{background:linear-gradient(135deg,#1f7a4d,#0d4a2e);border-color:#7fd9a6;color:#e9fff3}
+
+  /* Cortina de apertura */
+  #cubierta{position:fixed;inset:0;z-index:50;transition:opacity 1.1s ease, visibility 1.1s;display:flex}
+  #cubierta.oculta{opacity:0;visibility:hidden}
+  #cubierta .f-satin{position:absolute;inset:0}
+  #cubierta .intro-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+  #cubierta.oculta .f-satin{transform:scale(1.08);transition:transform 1.2s}
+  body:not(.abierta) main{filter:blur(0)}
+  body:not(.abierta){overflow:hidden}
+
+  /* Lazos y adornos flotantes */
+  .flotantes{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+  .flotante{position:absolute;top:-80px;opacity:.85;animation:caer linear infinite;filter:drop-shadow(0 0 6px rgba(127,166,255,.6))}
+  @keyframes caer{
+    0%{transform:translateY(-10vh) rotate(0deg)}
+    50%{transform:translateY(55vh) translateX(18px) rotate(20deg)}
+    100%{transform:translateY(115vh) translateX(-10px) rotate(-15deg)}
+  }
+  .bajo-lazo{position:absolute;opacity:.9;animation:mecer 6s ease-in-out infinite;transform-origin:top center;filter:drop-shadow(0 0 8px rgba(231,199,122,.5))}
+  @keyframes mecer{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+
+  /* Secciones */
+  .bloque{max-width:460px;width:100%;position:relative;z-index:2}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease, transform 1s ease}
+  .reveal.visto{opacity:1;transform:none}
+  .etiqueta{font-family:var(--f-titulo);font-size:12px;letter-spacing:.3em;color:var(--oro);text-transform:uppercase;margin-bottom:10px}
+  .titulo{font-family:var(--f-texto);font-weight:600;font-size:38px;line-height:1.2;letter-spacing:.02em;color:var(--oro-2);text-shadow:0 2px 12px rgba(0,0,20,.95),0 0 10px rgba(231,199,122,.35);margin-bottom:14px}
+  .texto{font-size:21px;line-height:1.55;color:#f4f7ff;text-shadow:0 1px 8px rgba(0,0,20,.8)}
+  .frase{font-family:var(--f-script);font-size:34px;line-height:1.25;color:#fff;margin:22px 0;text-shadow:0 0 16px rgba(127,166,255,.9)}
+  .sep{width:180px;height:24px;margin:18px auto;display:block}
+
+  /* Cuenta regresiva */
+  .cuenta{display:flex;gap:10px;justify-content:center;margin-top:18px}
+  .cuenta div{min-width:72px;padding:12px 6px;border-radius:14px;border:1px solid rgba(231,199,122,.6);background:rgba(10,26,68,.6);box-shadow:0 0 16px rgba(127,166,255,.35)}
+  .cuenta b{display:block;font-family:var(--f-titulo);font-size:28px;color:var(--oro-2)}
+  .cuenta span{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--plata)}
+
+  /* Tarjetas de detalle */
+  .tarjeta{margin:14px 0;padding:20px 18px;border-radius:16px;background:rgba(5,11,32,.55);border:1px solid rgba(231,199,122,.45);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .tarjeta h3{font-family:var(--f-titulo);font-size:14px;letter-spacing:.22em;color:var(--oro);margin-bottom:8px;text-transform:uppercase}
+  .tarjeta p{font-size:21px;color:#fff}
+  .icono{font-size:26px;display:block;margin-bottom:4px;filter:drop-shadow(0 0 6px var(--oro))}
+
+  /* Anfitriones */
+  .anfitriones{font-family:var(--f-script);font-size:44px;line-height:1.2;color:#fff;text-shadow:0 0 14px rgba(127,166,255,.9)}
+  .anfitriones small{display:block;font-family:var(--f-texto);font-size:20px;color:var(--plata);text-shadow:none;margin:6px 0}
+
+  .foto-marco img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+  .formulario{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+  .formulario input,.formulario textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid rgba(231,199,122,.6);background:rgba(5,11,32,.7);color:#fff;font:inherit;font-size:18px;outline:none}
+  .formulario input::placeholder,.formulario textarea::placeholder{color:#aab8d8}
+  .formulario .btn{margin-top:4px;align-self:center}
+  .formulario select{width:100%;padding:14px 16px;border-radius:14px;border:1px solid rgba(231,199,122,.6);background:rgba(5,11,32,.7);color:#fff;font:inherit;font-size:18px}
+  .opciones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .opciones label{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;border:1px solid rgba(231,199,122,.5);background:rgba(5,11,32,.6);font-size:18px;color:#fff;cursor:pointer}
+  .opciones input{accent-color:#e7c77a;width:auto;padding:0;border:0;background:none}
+  .opciones label{white-space:nowrap}
+  .aviso{font-size:18px;color:var(--oro-2)}
+  .pase-box{margin:0 0 18px;padding:16px;border-radius:16px;border:1px solid rgba(231,199,122,.6);background:rgba(5,11,32,.6)}
+  .pase-box:not(.ver){display:none}
+  .icono-titulo{display:block;width:84px;height:auto;margin:0 auto 6px}
+  .ilustracion{display:block;width:160px;height:auto;margin:14px auto 6px}
+  .icono-titulo.sobre{width:110px}
+  [hidden]{display:none!important}
+  .chips{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .chips span{display:flex;align-items:center;gap:8px;font-size:19px;color:#fff;padding:8px 14px;border-radius:999px;border:1px solid rgba(231,199,122,.5);background:rgba(5,11,32,.6)}
+  .chips i{width:18px;height:18px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.6)}
+  /* Destellos */
+  #brillos{position:fixed;inset:0;pointer-events:none;z-index:40}
+  #musicaBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--oro);background:rgba(5,11,32,.75);color:var(--oro-2);font-size:20px;cursor:pointer;display:none;align-items:center;justify-content:center}
+  body.abierta #musicaBtn{display:flex}
+  .toque{position:fixed;width:2px;height:2px;pointer-events:none;z-index:45}
+  .foto-marco{width:220px;height:280px;margin:0 auto 18px;border-radius:50% / 40%;border:3px solid var(--oro);padding:6px;background:linear-gradient(135deg,#fff1c2,#b8862b,#fff1c2);box-shadow:0 0 30px rgba(231,199,122,.5)}
+  .foto-marco div{width:100%;height:100%;border-radius:inherit;background:radial-gradient(circle at 30% 30%,#2b56b5,#0a1a44);display:flex;align-items:center;justify-content:center;font-family:var(--f-script);font-size:32px;color:var(--oro-2)}
+
+  .pie{font-family:var(--f-titulo);font-size:12px;letter-spacing:.3em;color:var(--oro-2);padding:10px}
+  @media (max-width:420px){.titulo-script{font-size:60px}.titulo{font-size:34px}.texto{font-size:19px}}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Cubierta de apertura -->
+<div id="cubierta">
+  <video class="intro-video" src="media/intro.mp4" playsinline preload="auto"></video>
+  <div class="flotantes" id="flotantes-cubierta"></div>
+  <div class="seccion" style="min-height:100dvh;height:100dvh;width:100%">
+    <button class="btn" id="abrir" type="button" style="position:absolute;left:50%;bottom:9%;transform:translateX(-50%);z-index:2;margin:0">✦ Abrir invitación ✦</button>
+  </div>
+</div>
+
+<main>
+  <!-- Portada -->
+  <section id="portada" class="seccion">
+    <div class="fondo f-satin"></div>
+    <div class="flotantes" id="flotantes-portada"></div>
+    <div class="bloque reveal">
+      <div class="kicker">Mis quince años</div>
+      <div class="titulo-serif">Mis XV</div>
+      <div class="nombre">Aryelis Masiel Frías Cortés</div>
+      <div class="fecha-corta">SÁBADO 26 DE DICIEMBRE · 2026</div>
+    </div>
+  </section>
+
+  <!-- Anfitriones y texto -->
+  <section class="seccion">
+    <div class="fondo f-bokeh"></div>
+    <div class="flotantes" id="flotantes-bokeh"></div>
+    <div class="bloque reveal">
+      <div class="etiqueta">Con mucha alegría</div>
+      <p class="anfitriones">Jennifer Barcop<small>y</small>Saúl Frías</p>
+      <p class="texto" style="margin-top:18px">Con mucha alegría y emoción, quiero invitarte a celebrar conmigo mis quince años. Será una noche muy especial en la que deseo compartir sonrisas, abrazos y momentos inolvidables junto a mis familiares y amigos.</p>
+    </div>
+  </section>
+
+  <!-- Fecha y lugar -->
+  <section id="fecha" class="seccion">
+    <div class="fondo f-terciopelo"></div>
+    <div class="flotantes" id="flotantes-terciopelo"></div>
+    <div class="bloque reveal">
+      <div class="cuenta" id="cuenta" aria-live="polite">
+        <div><b id="d">00</b><span>Días</span></div>
+        <div><b id="h">00</b><span>Horas</span></div>
+        <div><b id="m">00</b><span>Min</span></div>
+        <div><b id="s">00</b><span>Seg</span></div>
+      </div>
+      <a class="btn" id="calendario" href="#" role="button" style="margin-bottom:30px">Agregar al calendario</a>
+      <div class="tarjeta"><span class="icono">📅</span><h3>Fecha</h3><p>Sábado 26 de diciembre de 2026</p></div>
+      <div class="tarjeta"><span class="icono">🕗</span><h3>Hora</h3><p>8:00 PM</p></div>
+      <div class="tarjeta"><span class="icono">📍</span><h3>Lugar</h3><p>La Tosca, Margarita Chepo</p>
+        <a class="btn" href="https://maps.app.goo.gl/foH5N3mj4X4LEHPA9?g_st=ic" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Código de vestimenta -->
+  <section class="seccion">
+    <div class="fondo f-lazos"></div>
+    <div class="bloque reveal">
+      <img class="ilustracion" src="media/pareja-formal.png" alt="" aria-hidden="true" style="width:190px;margin:70px auto 18px">
+      <div class="etiqueta" style="margin-top:20px">Código de vestimenta</div>
+      <div class="titulo">Formal</div>
+      <svg class="sep" viewBox="0 0 180 24"><path d="M0 12 H70 M110 12 H180" stroke="#e7c77a" stroke-width="1.2"/><path d="M90 2 L98 12 L90 22 L82 12Z" fill="#fff1c2"/></svg>
+      <p class="texto">Te pedimos vestir con elegancia para acompañarme en esta noche tan especial.</p>
+      <div class="prohibidos">
+        <p class="etiqueta" style="margin:18px 0 10px">Colores prohibidos</p>
+        <div class="chips"><span><i style="background:#1d3f8f"></i>Azul</span><span><i style="background:linear-gradient(135deg,#f4f8ff,#9fb0c9)"></i>Plateado</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mesa de regalos -->
+  <section class="seccion">
+    <div class="fondo f-lazos"></div>
+    <div class="flotantes" id="flotantes-lazos"></div>
+    <div class="bloque reveal">
+      <img class="icono-titulo" src="media/sobre-sello.png" alt="" aria-hidden="true" style="width:200px;margin:56px auto 14px">
+      <div class="etiqueta">Mesa de regalos</div>
+      <div class="titulo">Tu presencia es mi mejor regalo</div>
+    </div>
+  </section>
+
+  <!-- Frase corta -->
+  <section class="seccion">
+    <div class="bloque reveal">
+      <p class="frase">Quince años, mil sueños y un corazón lleno de ilusiones. Hoy comienza una nueva historia</p>
+    </div>
+  </section>
+
+  <!-- Playlist -->
+  <section class="seccion">
+    <div class="fondo f-bokeh"></div>
+    <div class="flotantes" id="flotantes-bokeh2"></div>
+    <div class="bloque reveal">
+      <div class="etiqueta">Playlist</div>
+      <img class="icono-titulo" src="media/clave-sol.png" alt="" aria-hidden="true" style="width:70px;margin:0 auto 8px">
+      <div class="titulo">Sugiere una canción</div>
+      <p class="texto">Ayúdame a armar la música de la noche.</p>
+      <div class="formulario">
+        <input id="cancion" type="text" placeholder="Canción y artista" maxlength="120">
+        <button class="btn" id="enviarCancion" type="button">🎵 Enviar sugerencia</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mensaje para la quinceañera -->
+  <section class="seccion">
+    <div class="fondo f-satin"></div>
+    <div class="flotantes" id="flotantes-satin"></div>
+    <div class="bloque reveal">
+      <div class="etiqueta">Mensaje para la quinceañera</div>
+      <div class="titulo">Déjame un mensaje</div>
+      <div class="formulario">
+        <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje de felicitación" maxlength="500"></textarea>
+        <button class="btn" id="enviarMensaje" type="button">💌 Enviar mensaje</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Confirmación -->
+  <section class="seccion">
+    <div class="fondo f-perlas"></div>
+    <div class="flotantes" id="flotantes-perlas"></div>
+    <div class="bloque reveal">
+      <div id="pase" class="pase-box">
+        <div class="etiqueta">Pase personal</div>
+        <p class="texto">Hola, <b id="paseNombre"></b></p>
+        <p class="texto" id="paseTexto"></p>
+      </div>
+      <div class="etiqueta">Confirma tu asistencia</div>
+      <div class="titulo">¿Nos acompañas?</div>
+      <form id="rsvp" class="formulario" novalidate>
+        <input id="fNombre" type="text" placeholder="Tu nombre" maxlength="120">
+        <div class="opciones">
+          <label><input type="radio" name="va" value="si" checked> Sí asistiré</label>
+          <label><input type="radio" name="va" value="no"> No podré ir</label>
+        </div>
+        <div id="cuantosBox"><select id="fCuantos" aria-label="Número de personas"></select></div>
+        <p class="aviso" id="aviso" hidden></p>
+        <button class="btn verde" type="submit">Confirmar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Agradecimiento y cuenta regresiva -->
+  <section class="seccion">
+    <div class="bloque reveal">
+      <p class="texto" style="font-style:italic">A Dios, gracias por regalarme la vida y permitirme llegar a este momento tan especial. A mi familia y amigos, gracias por su amor, compañía y por ser parte de mi historia.</p>
+    </div>
+  </section>
+
+  <footer class="seccion">
+    <div class="fondo f-galaxia"></div>
+    <div class="flotantes" id="flotantes-galaxia"></div>
+    <div class="bloque reveal">
+      <div class="titulo">Gracias</div>
+      <p class="texto">Nos vemos en la pista de baile ✦</p>
+      <p class="pie" style="margin-top:30px">MIS XV · 26 · 12 · 2026</p>
+    </div>
+  </footer>
+</main>
+
+<canvas id="brillos"></canvas>
+<script src="config.js"></script>
+
+<script>
+  /* ---------- Configuración (editar aquí) ---------- */
+  const EVENTO = { inicio: new Date(2026, 11, 26, 20, 0, 0), titulo: "Mis XV Años", lugar: "La Tosca, Margarita Chepo" };
+
+  /* ---------- Lazos, corazones y adornos ---------- */
+  const LAZO = (c) => `<svg viewBox="0 0 100 80" width="${c.w}"><defs><linearGradient id="g${c.id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a64c9"/><stop offset=".6" stop-color="#0a1a44"/><stop offset="1" stop-color="#7fa6ff"/></linearGradient></defs><path d="M50 40 C30 10 5 15 8 38 C10 55 35 50 50 40Z" fill="url(#g${c.id})"/><path d="M50 40 C70 10 95 15 92 38 C90 55 65 50 50 40Z" fill="url(#g${c.id})"/><path d="M50 40 C40 60 28 74 22 78 M50 40 C60 60 72 74 78 78" stroke="#1d3f8f" stroke-width="5" fill="none"/><circle cx="50" cy="40" r="7" fill="#e7c77a"/></svg>`;
+  const PERLA = (c) => `<svg viewBox="0 0 20 20" width="${c.w}"><circle cx="10" cy="10" r="9" fill="url(#p)"/><defs><radialGradient id="p"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#e9efff"/><stop offset="1" stop-color="#9fb4d8"/></radialGradient></defs></svg>`;
+  const CORAZON = (c) => `<svg viewBox="0 0 24 22" width="${c.w}"><path d="M12 21 L3 12 C0 9 1 3 6 2 C9 1.5 11 3.5 12 5 C13 3.5 15 1.5 18 2 C23 3 24 9 21 12Z" fill="#2c5bd1" stroke="#e7c77a" stroke-width="1.2"/></svg>`;
+  const ESTRELLA = (c) => `<svg viewBox="0 0 20 20" width="${c.w}"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#fff1c2"/></svg>`;
+  const DIBUJOS = [LAZO, PERLA, CORAZON, ESTRELLA];
+
+  function llenarFlotantes(id, cantidad) {
+    const cont = document.getElementById(id); if (!cont) return;
+    for (let i = 0; i < cantidad; i++) {
+      const tipo = i % 4 === 0 ? 0 : (Math.random() < .5 ? 1 : (Math.random() < .5 ? 2 : 3));
+      const el = document.createElement("div");
+      el.className = "flotante";
+      const w = tipo === 0 ? 34 + Math.random() * 26 : 12 + Math.random() * 14;
+      el.innerHTML = DIBUJOS[tipo]({ w, id: id + i });
+      el.style.left = (Math.random() * 100) + "%";
+      el.style.animationDuration = (9 + Math.random() * 10) + "s";
+      el.style.animationDelay = (-Math.random() * 14) + "s";
+      cont.appendChild(el);
+    }
+  }
+  [["flotantes-cubierta",14],["flotantes-portada",12],["flotantes-bokeh",8],["flotantes-terciopelo",8],["flotantes-lazos",12],["flotantes-perlas",10],["flotantes-galaxia",10],["flotantes-bokeh2",8],["flotantes-satin",10]].forEach(([i,n]) => llenarFlotantes(i,n));
+
+  /* Lazos fijos en las esquinas de las secciones */
+  document.querySelectorAll("#portada, #fecha").forEach((sec, idx) => {
+    const lazo = document.createElement("div");
+    lazo.className = "bajo-lazo";
+    lazo.style.cssText = idx ? "top:-8px;left:-18px;width:120px" : "top:-8px;right:-18px;width:130px";
+    lazo.innerHTML = LAZO({ w: 120, id: "esq" + idx });
+    sec.appendChild(lazo);
+  });
+
+  /* ---------- Destellos (brillo) ---------- */
+  const cv = document.getElementById("brillos"), ctx = cv.getContext("2d");
+  let pts = [];
+  function ajustar(){ cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); }
+  addEventListener("resize", ajustar); ajustar();
+  function brillo(x, y, n = 14) {
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * Math.PI * 2, v = 1 + Math.random() * 3.5;
+      pts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 1, life: 1, r: 1 + Math.random() * 2.2 });
+    }
+  }
+  function frame() {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    if (Math.random() < .12) brillo(Math.random() * innerWidth, Math.random() * innerHeight * .6, 1); // brillo ambiente
+    pts = pts.filter(p => p.life > 0);
+    for (const p of pts) {
+      p.x += p.vx; p.y += p.vy; p.vy += .03; p.life -= .02;
+      ctx.globalAlpha = Math.max(p.life, 0);
+      ctx.beginPath(); ctx.fillStyle = "#fff1c2"; ctx.shadowColor = "#e7c77a"; ctx.shadowBlur = 8;
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1; ctx.shadowBlur = 0;
+    requestAnimationFrame(frame);
+  }
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) frame();
+  addEventListener("pointermove", e => { if (Math.random() < .35) brillo(e.clientX, e.clientY, 2); });
+  addEventListener("pointerdown", e => brillo(e.clientX, e.clientY, 18));
+
+  /* ---------- Pase personal, confirmación y playlist ---------- */
+  const C = window.INVITACION || {};
+  const SCRIPT = String(C.scriptUrl||"").trim();
+  const WA = "https://wa.me/50762975638?text=";
+  const wa = m => WA + encodeURIComponent(m);
+  const q = sel => document.querySelector(sel);
+  const ps = new URLSearchParams(location.search);
+  const invitado = (ps.get("n")||"").trim();
+  const puestos = parseInt(ps.get("p"),10) > 0 ? parseInt(ps.get("p"),10) : 0;
+  if (invitado || puestos) {
+    q("#pase").classList.add("ver");
+    q("#paseNombre").textContent = invitado || "nuestro invitado";
+    q("#paseTexto").textContent = puestos ? (puestos===1 ? "Tienes 1 puesto reservado en tu honor" : "Tienes "+puestos+" puestos reservados en tu honor") : "";
+    if (invitado) q("#fNombre").value = invitado;
+  }
+  const max = puestos || 6, sel = q("#fCuantos");
+  for (let i=1;i<=max;i++){ const o=document.createElement("option"); o.value=i; o.textContent=i+(i===1?" persona":" personas"); sel.appendChild(o); }
+  document.querySelectorAll("input[name=va]").forEach(r => r.addEventListener("change", () => {
+    q("#cuantosBox").hidden = q("input[name=va]:checked").value === "no";
+  }));
+  async function enviar(datos){
+    const r = await fetch(SCRIPT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(datos)});
+    const j = await r.json(); if(!j.ok) throw new Error(j.error||"error"); return j;
+  }
+  q("#rsvp").addEventListener("submit", async e => {
+    e.preventDefault();
+    const nom = q("#fNombre").value.trim(), aviso = q("#aviso");
+    if (!nom) { aviso.textContent="Escribe tu nombre para confirmar ✨"; aviso.hidden=false; q("#fNombre").focus(); return; }
+    aviso.hidden = true;
+    const va = q("input[name=va]:checked").value === "si", n = parseInt(sel.value,10) || 1;
+    const b = q("#rsvp button[type=submit]");
+    if (SCRIPT) {
+      b.disabled = true; aviso.textContent="Enviando…"; aviso.hidden=false;
+      try {
+        await enviar({action:"rsvp", nombre:nom, asiste: va?"si":"no", personas: va?n:0, puestos: puestos||"", invitado: invitado});
+        aviso.textContent = va ? "¡Gracias, "+nom+"! Tu asistencia quedó confirmada ✨" : "Gracias por avisarnos, "+nom+". ¡Te extrañaremos! 🌸";
+      } catch(err) { aviso.textContent="No se pudo enviar. Revisa tu conexión e inténtalo de nuevo."; }
+      b.disabled = false; return;
+    }
+    const msg = va
+      ? "¡Hola! Soy "+nom+". Confirmo mi asistencia a los XV Años de Aryelis ✨ Asistiremos "+n+(n===1?" persona.":" personas.")
+      : "¡Hola! Soy "+nom+". Lamentablemente no podré asistir a los XV Años de Aryelis. ¡Le deseo una noche de cuento! 🌸";
+    window.open(wa(msg), "_blank", "noopener");
+  });
+  q("#enviarCancion").addEventListener("click", async () => {
+    const c = q("#cancion").value.trim();
+    if (!c) { q("#cancion").focus(); return; }
+    if (SCRIPT) {
+      const b = q("#enviarCancion"); b.disabled = true;
+      try { await enviar({action:"cancion", cancion:c, nombre: invitado}); q("#cancion").value=""; alert("¡Gracias! «"+c+"» ya está en la playlist 🎶"); }
+      catch(err) { alert("No se pudo enviar. Inténtalo de nuevo."); }
+      b.disabled = false; return;
+    }
+    window.open(wa("🎶 Sugerencia para la playlist de los XV de Aryelis: "+c), "_blank", "noopener");
+  });
+  q("#enviarMensaje").addEventListener("click", () => {
+    const v = q("#mensaje").value.trim();
+    if (!v) { q("#mensaje").focus(); return; }
+    window.open(wa("Mensaje para la quinceañera: "+v), "_blank", "noopener");
+  });
+
+  /* ---------- Apertura ---------- */
+  const intro = document.querySelector(".intro-video");
+  function abrirInvitacion(){
+    const c = document.getElementById("cubierta");
+    const r = document.getElementById("abrir").getBoundingClientRect();
+    brillo(r.left + r.width / 2, r.top + r.height / 2, 60);
+    c.classList.add("oculta");
+    document.body.classList.add("abierta");
+    document.body.style.overflow = "";
+    const mu = document.getElementById("musica"), mb = document.getElementById("musicaBtn");
+    mu.volume = .5;
+    mu.play().then(() => mb.textContent = "♪").catch(() => mb.textContent = "♪");
+    mb.addEventListener("click", () => { if (mu.paused) { mu.play(); mb.textContent = "♪"; } else { mu.pause(); mb.textContent = "×"; } });
+    setTimeout(() => c.remove(), 1200);
+    setTimeout(revelar, 300);
+  }
+  document.getElementById("abrir").addEventListener("click", () => {
+    document.getElementById("abrir").style.visibility = "hidden";
+    intro.muted = false;
+    intro.currentTime = 0;
+    intro.onended = abrirInvitacion;
+    intro.play().catch(abrirInvitacion);
+  });
+
+  /* ---------- Revelar al hacer scroll ---------- */
+  const obs = new IntersectionObserver(entradas => {
+    entradas.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visto"); obs.unobserve(e.target); } });
+  }, { threshold: .15 });
+  function revelar(){ document.querySelectorAll(".reveal").forEach(el => obs.observe(el)); }
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".reveal").forEach(el => el.classList.add("visto"));
+
+  /* ---------- Cuenta regresiva ---------- */
+  function cuenta() {
+    const diff = EVENTO.inicio - new Date();
+    const pad = n => String(Math.max(0, n)).padStart(2, "0");
+    if (diff <= 0) { ["d","h","m","s"].forEach(k => document.getElementById(k).textContent = "00"); return; }
+    const d = Math.floor(diff / 864e5), h = Math.floor(diff % 864e5 / 36e5), m = Math.floor(diff % 36e5 / 6e4), s = Math.floor(diff % 6e4 / 1e3);
+    document.getElementById("d").textContent = pad(d);
+    document.getElementById("h").textContent = pad(h);
+    document.getElementById("m").textContent = pad(m);
+    document.getElementById("s").textContent = pad(s);
+  }
+  cuenta(); setInterval(cuenta, 1000);
+
+  /* ---------- Agregar al calendario (.ics) ---------- */
+  document.getElementById("calendario").addEventListener("click", e => {
+    e.preventDefault();
+    const f = d => d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+    const fin = new Date(EVENTO.inicio.getTime() + 4 * 36e5);
+    const ics = ["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT",`DTSTART:${f(EVENTO.inicio)}`,`DTEND:${f(fin)}`,`SUMMARY:${EVENTO.titulo}`,`LOCATION:${EVENTO.lugar}`,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+    a.download = "mis-xv.ics"; a.click();
+  });
+</script>
+<audio id="musica" src="media/musica.mp3" loop preload="auto"></audio>
+<button id="musicaBtn" type="button" aria-label="Música de fondo">♪</button>
+</body>
+</html>
